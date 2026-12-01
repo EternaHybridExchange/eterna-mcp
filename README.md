@@ -95,7 +95,7 @@ Example:
 ```typescript
 const balance = await eterna.getBalance();
 const ticker = await eterna.getTickers("BTCUSDT");
-return { equity: balance.totalEquity, last: ticker[0]?.lastPrice };
+return { equity: balance.totalEquity, last: ticker.list?.[0]?.lastPrice };
 ```
 
 ---

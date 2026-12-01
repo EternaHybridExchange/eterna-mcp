@@ -31,7 +31,7 @@ Free MCP plugin for Eterna. Connect an agent to a managed crypto exchange: marke
 
 ## Testing instructions
 
-Connect is free. No API key, no deposit. 1) Add Streamable HTTP https://mcp.eterna.exchange/mcp or install this repo. 2) On 401, finish OAuth at ai-auth.eterna.exchange, scope mcp:full. Sign-in creates an empty sub-account. No KYC. 3) search_sdk for getTickers, then execute_code: return await eterna.getTickers('BTCUSDT'). Expect a price. 4) getBalance() may be 0. Do not place an order. Fees (0.034% maker, 0.055% taker) apply only when a later order fills. Exchange fees, not a plugin fee. Support: contact@eterna.exchange Terms: https://eterna.exchange/terms-privacy
+Connect is free. No API key, no deposit. 1) Add Streamable HTTP https://mcp.eterna.exchange/mcp or install this repo. 2) On 401, finish OAuth at ai-auth.eterna.exchange, scope mcp:full. Sign-in creates an empty sub-account. No KYC. 3) search_sdk for getTickers, then execute_code: return (await eterna.getTickers('BTCUSDT')).list[0].lastPrice. Expect a price. 4) getBalance() may be 0. Do not place an order. Fees (0.034% maker, 0.055% taker) apply only when a later order fills. Exchange fees, not a plugin fee. Support: contact@eterna.exchange Terms: https://eterna.exchange/terms-privacy
 
 ## Glama listing description
 
