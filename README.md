@@ -2,7 +2,7 @@
 
 **The fastest way to give your AI agent real trading capabilities.**
 
-**No KYC. Sandboxed TypeScript SDK. Isolated sub-accounts. 0.014% maker fees on futures.**
+**No KYC. Sandboxed TypeScript SDK. Isolated sub-accounts. Connecting is free. Perpetual fees are 0.034% maker / 0.055% taker, only when an order fills.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![MCP Protocol](https://img.shields.io/badge/MCP-Streamable_HTTP-green.svg)](https://modelcontextprotocol.io)
@@ -110,7 +110,7 @@ return { equity: balance.totalEquity, last: ticker[0]?.lastPrice };
 | **Execution model** | Sandboxed TypeScript SDK | Usually one tool per endpoint | Custom code |
 | **Transport** | Streamable HTTP (remote) | Often stdio (local only) | HTTP |
 | **Maintenance** | Zero — we handle updates | You manage | You manage |
-| **Futures fees** | 0.014% maker / 0.035% taker | Retail unless you negotiate VIP | Retail unless you negotiate VIP |
+| **Futures fees** | 0.034% maker / 0.055% taker, only on a fill. Connect is $0. | Retail unless you negotiate VIP | Retail unless you negotiate VIP |
 
 ### What you don't have to build
 
@@ -158,7 +158,7 @@ Details: [docs/authentication.md](docs/authentication.md)
 
 ## Markets
 
-- **USDT-margined perpetual futures** (200+ pairs, default `market: "linear"`)
+- **USDT-margined perpetual futures** (800+ pairs, default `market: "linear"`)
 - **USDT spot** via `placeOrder({ …, market: "spot" })`, `sellSpotBalance(symbol)`, and spot-aware market data / order methods
 
 See [docs/tools-reference.md](docs/tools-reference.md#markets-linear-vs-spot).
@@ -196,6 +196,31 @@ Or grab the latest bundle: https://ai.eterna.exchange/claude-skills
 - [ROADMAP.md](ROADMAP.md) — What's next
 
 Machine-readable product facts: https://ai.eterna.exchange/llms.txt
+
+---
+
+## Marketplace plugin (Cursor and Grok Bot)
+
+This repository is a free plugin. Installing it and connecting to the MCP server costs $0. There is no subscription, no seat fee, and no charge for calling the server.
+
+When an order is filled, the exchange charges its published trading fees. Regular-tier USDT perpetual fees are 0.034% maker and 0.055% taker ([pricing](https://ai.eterna.exchange/pricing.md)). Those are execution fees on the venue, not a fee for the plugin. A reviewer can connect, read a ticker, and read a zero balance without depositing and without placing an order.
+
+How to test without a deposit:
+
+1. Install the plugin from this repo, or add `https://mcp.eterna.exchange/mcp` as a Streamable HTTP server. The plugin manifest is [`.cursor-plugin/plugin.json`](.cursor-plugin/plugin.json) and the server entry is [`mcp.json`](mcp.json). No API key is baked in.
+2. Complete OAuth when the client receives HTTP 401 (`mcp:full` at `https://ai-auth.eterna.exchange`). The first sign-in creates an isolated sub-account. No KYC and no deposit.
+3. Call `search_sdk` for `getTickers`, then `execute_code` with `return await eterna.getTickers("BTCUSDT")`.
+4. `eterna.getBalance()` may be 0. Do not place an order.
+
+Terms and privacy: https://eterna.exchange/terms-privacy
+
+Eterna does not use plugin or marketplace user content to train AI or machine learning models. The published privacy policy says personal information is not shared with third parties.
+
+Support: **contact@eterna.exchange**
+
+The marketplace bundle is only [`skills/marketplace`](skills/marketplace) and [`rules/`](rules). Claude Code strategy skills under `skills/claude-code/` stay in the repo and are not part of the installed plugin. Paste-ready form text is in [docs/marketplace-submission.md](docs/marketplace-submission.md).
+
+Logo for the listing: [`assets/logo.png`](assets/logo.png) (square mark on a background plate). Public URL after this file is on `main`: `https://raw.githubusercontent.com/EternaHybridExchange/eterna-mcp/main/assets/logo.png`
 
 ---
 
