@@ -14,6 +14,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 - Published fee figures now match https://ai.eterna.exchange/pricing.md: MCP access is $0, USDT perpetual fees are 0.034% maker and 0.055% taker, charged only when an order fills
+- Official registry metadata (`server.json` 1.0.1) no longer asks clients for a required API key. Clients start OAuth on their own. The listing description says connecting is free and fees apply only when an order is filled.
 
 ## [1.0.0] - 2026-07-29
 
