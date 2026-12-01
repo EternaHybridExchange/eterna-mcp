@@ -22,7 +22,7 @@ Exchange fees apply only when an order is filled. Regular-tier USDT perpetual fe
 ```typescript
 const ticker = await eterna.getTickers("BTCUSDT");
 const balance = await eterna.getBalance();
-return { last: ticker[0]?.lastPrice, equity: balance.totalEquity };
+return { last: ticker.list?.[0]?.lastPrice, equity: balance.totalEquity };
 ```
 
 A zero balance is a valid result. Do not deposit or trade just to make the check pass.
