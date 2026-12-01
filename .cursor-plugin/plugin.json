@@ -1,0 +1,16 @@
+{
+  "name": "eterna-mcp",
+  "version": "1.0.0",
+  "description": "Free MCP connection to Eterna. Market data, balances, and perpetual futures through a sandboxed TypeScript SDK. Installing and connecting is free. Exchange trading fees apply only when an order is filled.",
+  "author": {
+    "name": "Eterna",
+    "email": "contact@eterna.exchange"
+  },
+  "homepage": "https://ai.eterna.exchange",
+  "repository": "https://github.com/EternaHybridExchange/eterna-mcp",
+  "license": "MIT",
+  "keywords": ["mcp", "trading", "crypto", "perpetuals", "exchange"],
+  "logo": "assets/logo.png",
+  "skills": "./skills/marketplace",
+  "rules": "./rules"
+}

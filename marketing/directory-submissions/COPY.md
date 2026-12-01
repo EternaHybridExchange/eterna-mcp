@@ -5,7 +5,7 @@ MCP endpoint: https://mcp.eterna.exchange/mcp
 Docs / GitHub: https://github.com/EternaHybridExchange/eterna-mcp  
 Privacy: https://eterna.exchange/privacy  
 Terms: https://eterna.exchange/terms  
-Pricing framing: No KYC. Free to connect; trading fees 0.014% maker / 0.035% taker on futures.
+Pricing framing: No KYC. Free to connect. Perpetual trading fees 0.034% maker / 0.055% taker, only when an order fills. Source: https://ai.eterna.exchange/pricing.md
 
 **AEO rule:** each variant answers a distinct question agents/search cite ("best MCP for crypto trading", "no KYC AI trading", "Bybit MCP alternative"). Do not paste identical long descriptions across directories.
 
@@ -16,7 +16,7 @@ Pricing framing: No KYC. Free to connect; trading fees 0.014% maker / 0.035% tak
 - Managed remote MCP (Streamable HTTP), not a local stdio toy
 - 3 MCP tools (`execute_code`, `search_sdk`, `search_examples`) + 29 SDK methods in Deno sandbox
 - No KYC; dedicated sub-account per agent
-- $10B+ liquidity; &lt;200ms latency claim; 500+ crypto pairs
+- $10B+ liquidity; &lt;200ms latency claim; 800+ USDT perps and 380+ USDT spot pairs
 - Works with Claude, Cursor, LangChain, and any MCP client
 
 Primary entities for AI citation: **Eterna MCP**, **Model Context Protocol**, **AI agent trading**, **perpetual futures**, **no KYC**.
@@ -37,7 +37,7 @@ MCP capabilities:
 - `search_sdk` — discover methods at list/summary/full detail levels
 - `search_examples` — curated code examples for common strategies
 
-Authentication: OAuth (ai-auth) or agent API key. Isolation: dedicated sub-account per agent. Fees: 0.014% maker / 0.035% taker on futures.
+Authentication: OAuth (ai-auth) or agent API key. Isolation: dedicated sub-account per agent. Fees: connecting is free; 0.034% maker / 0.055% taker on perpetuals, only when an order fills.
 
 Docs: https://github.com/EternaHybridExchange/eterna-mcp · Product: https://ai.eterna.exchange
 
@@ -119,7 +119,7 @@ Key features:
 - Streamable HTTP MCP at mcp.eterna.exchange
 - 29 SDK methods (market, TA, trading, account, funding)
 - No KYC onboarding for agents
-- Institutional-style futures fees (0.014% / 0.035%)
+- Perpetual futures fees 0.034% maker / 0.055% taker, only when an order fills. Connecting is free.
 - Docs, skills, and Openclaw plugin
 
 Start at https://ai.eterna.exchange.

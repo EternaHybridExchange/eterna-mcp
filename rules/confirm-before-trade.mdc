@@ -1,0 +1,12 @@
+---
+description: Confirm with the user before any Eterna order, withdrawal, or transfer. Reads stay free.
+alwaysApply: true
+---
+
+When the Eterna MCP plugin is connected:
+
+- Installing the plugin and connecting to https://mcp.eterna.exchange/mcp is free. There is no subscription.
+- Exchange fees apply only when an order is filled. Published regular-tier perpetual fees are 0.034% maker and 0.055% taker (https://ai.eterna.exchange/pricing.md).
+- `search_sdk`, `search_examples`, and read-only SDK calls (tickers, order book, instruments, indicators, balances, positions, orders) do not need an extra confirmation.
+- Do not place, close, cancel, change leverage, transfer, swap, or withdraw until the user explicitly confirms that action in this conversation.
+- On an infrastructure error, report it. Do not retry with a new order.

@@ -4,6 +4,17 @@ All notable changes to the Eterna MCP Gateway will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Added
+- Cursor and Grok Bot plugin manifest (`.cursor-plugin/plugin.json`, `mcp.json`) with OAuth and no embedded API key
+- Marketplace skill and a confirm-before-trade rule. Claude Code strategy skills are not part of the plugin bundle
+- Square listing logo at `assets/logo.png`
+- `glama.json` maintainer entry for the GitHub namespace listing
+
+### Changed
+- Published fee figures now match https://ai.eterna.exchange/pricing.md: MCP access is $0, USDT perpetual fees are 0.034% maker and 0.055% taker, charged only when an order fills
+
 ## [1.0.0] - 2026-07-29
 
 ### Changed
