@@ -1,46 +1,26 @@
-# Fee Comparison
+# Fee schedule
 
-## Trading Fees
+Figures below are the published regular tier. Source: https://ai.eterna.exchange/pricing.md
 
-Eterna agents trade through Bybit's master/sub-account structure, which qualifies for institutional-tier fee schedules.
+## Plugin and MCP access
 
-### Futures (USDT Perpetuals)
+- MCP server, Deno sandbox, and isolated sub-account: $0
+- No subscription and no seat fee
+- Connecting does not place an order and does not incur a trading fee
 
-| Provider | Maker Fee | Taker Fee | How |
-|---|---|---|---|
-| **Eterna MCP** | 0.014% | 0.035% | Master account VIP tier, inherited by sub-accounts |
-| Self-hosted (Bybit default) | 0.020% | 0.055% | Standard retail tier unless you independently qualify |
-| Self-hosted (Bybit VIP 1) | 0.016% | 0.042% | Requires $10M+ monthly volume on your account |
+## USDT perpetual futures
 
-### Spot
+Charged by the exchange only when an order is filled.
 
-| Provider | Maker Fee | Taker Fee | How |
-|---|---|---|---|
-| **Eterna MCP** | 0.065% | 0.0775% | Master account VIP tier, inherited by sub-accounts |
-| Self-hosted (Bybit default) | 0.100% | 0.100% | Standard retail tier unless you independently qualify |
-| Self-hosted (Bybit VIP 1) | 0.060% | 0.080% | Requires $10M+ monthly volume on your account |
-
-### What this means in practice
-
-For a $10,000 futures trade:
-
-| | Eterna | Self-hosted (default) | Savings |
-|---|---|---|---|
-| **Market order (taker)** | $3.50 | $5.50 | $2.00 per trade |
-| **Limit order (maker)** | $1.40 | $2.00 | $0.60 per trade |
-
-At 10 futures trades/day, Eterna saves $6-20/day ($180-600/month) compared to default Bybit fees.
-
-## Infrastructure Costs
-
-| | Eterna MCP | Self-hosted MCP |
+| Venue | Maker | Taker |
 |---|---|---|
-| **Server** | $0 (hosted) | $5-50/mo (VPS/cloud) |
-| **Maintenance** | $0 | Your time |
-| **API key rotation** | Automatic | Manual |
-| **Bybit API updates** | We handle it | You update & redeploy |
-| **Monitoring** | Built-in | You build it |
+| Eterna (regular tier) | 0.034% | 0.055% |
+| Bybit public non-VIP | 0.020% | 0.055% |
 
-## No Hidden Fees
+A $10,000 taker fill on Eterna is $5.50. A $10,000 maker fill is $3.40.
 
-Eterna does not charge a platform fee, subscription, or per-trade surcharge. The only fees are Bybit's standard trading fees at the master account's VIP tier, passed through directly to your sub-account.
+## What is not a plugin fee
+
+Deposits have no Eterna fee (blockchain gas only). Withdrawals use the network fee and still need an explicit approval step. There is no platform surcharge on top of the fill fee.
+
+Spot markets are available through the same MCP server. Use the pricing page for any figure that is not in the perpetual table above.
