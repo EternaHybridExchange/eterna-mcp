@@ -23,7 +23,7 @@ Check "I tested this locally and in the app" only after the OAuth read test in R
 | Server or repo | https://github.com/EternaHybridExchange/eterna-mcp |
 | Where to list | Grok Bot and Cursor |
 
-The logo file is a 512x512 PNG of the existing Eterna mark on a mint plate. It is already in this repo at `assets/logo.png`.
+The logo file is a 512x512 PNG of the existing Eterna mark on a mint plate. It is in this repo at `assets/logo.png`. Until that path is on `main`, the same image is already public at https://raw.githubusercontent.com/EternaHybridExchange/eterna-mcp/main/marketing/directory-submissions/assets/logo-512.png
 
 ## Brief description
 
