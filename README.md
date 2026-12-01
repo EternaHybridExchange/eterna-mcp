@@ -8,6 +8,7 @@
 [![MCP Protocol](https://img.shields.io/badge/MCP-Streamable_HTTP-green.svg)](https://modelcontextprotocol.io)
 [![Tools](https://img.shields.io/badge/Tools-3-orange.svg)](#mcp-tools)
 [![SDK](https://img.shields.io/badge/SDK_methods-30-blue.svg)](#sdk-methods-via-execute_code)
+[![Eterna MCP connector](https://glama.ai/mcp/connectors/io.github.EternaHybridExchange/eterna-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.EternaHybridExchange/eterna-mcp)
 
 ---
 

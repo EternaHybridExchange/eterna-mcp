@@ -64,6 +64,8 @@ Authorization: Bearer eterna_mcp_<hex…>
 
 OAuth clients should **omit** a hardcoded API key and complete the connector sign-in instead.
 
+The official registry entry does the same: `server.json` does not list `Authorization` as a required header. A required secret there makes clients ask for a pasted token instead of opening sign-in.
+
 ---
 
 ## What auth unlocks

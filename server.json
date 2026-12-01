@@ -2,9 +2,16 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.EternaHybridExchange/eterna-mcp",
   "title": "Eterna MCP",
-  "description": "No-KYC managed MCP for AI agents: sandboxed TypeScript trading SDK, isolated sub-accounts, futures.",
-  "version": "1.0.0",
+  "description": "Free Eterna MCP: TypeScript trading SDK, isolated sub-account. Fees only on a filled order.",
+  "version": "1.0.1",
   "websiteUrl": "https://ai.eterna.exchange",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/EternaHybridExchange/eterna-mcp/main/assets/logo.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/EternaHybridExchange/eterna-mcp",
     "source": "github"
@@ -12,15 +19,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mcp.eterna.exchange/mcp",
-      "headers": [
-        {
-          "name": "Authorization",
-          "description": "Bearer access token from OAuth (ai-auth, scope mcp:full) or a legacy agent API key. See https://github.com/EternaHybridExchange/eterna-mcp/blob/main/docs/authentication.md",
-          "isRequired": true,
-          "isSecret": true
-        }
-      ]
+      "url": "https://mcp.eterna.exchange/mcp"
     }
   ]
 }
